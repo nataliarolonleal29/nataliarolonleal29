@@ -1,0 +1,57 @@
+<svg width="850" height="260" viewBox="0 0 850 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="850" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F19" />
+      <stop offset="50%" stop-color="#131126" />
+      <stop offset="100%" stop-color="#1A1025" />
+    </linearGradient>
+    <linearGradient id="textGrad" x1="45" y1="110" x2="560" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#F472B6" />
+    </linearGradient>
+    <linearGradient id="bottomBar" x1="0" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#F472B6" />
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#A855F7" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="850" height="260" rx="12" fill="url(#bgGrad)" stroke="#2E264F" stroke-width="1.5" />
+  <rect width="850" height="260" rx="12" fill="url(#grid)" />
+
+  <circle cx="24" cy="22" r="5.5" fill="#F43F5E" />
+  <circle cx="42" cy="22" r="5.5" fill="#FBBF24" />
+  <circle cx="60" cy="22" r="5.5" fill="#34D399" />
+  <text x="425" y="26" fill="#94A3B8" font-family="monospace" font-size="12" text-anchor="middle">~/developer — zsh</text>
+
+  <text x="48" y="72" fill="#A855F7" font-family="monospace" font-size="15" font-weight="bold">$</text>
+  <text x="65" y="72" fill="#E2E8F0" font-family="monospace" font-size="15">whoami</text>
+  <rect x="128" y="58" width="9" height="17" fill="#F472B6">
+    <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite" />
+  </rect>
+
+  <text x="45" y="122" fill="url(#textGrad)" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">
+    Natalia Rolón Leal
+  </text>
+
+  <text x="48" y="156" font-family="monospace" font-size="16" font-weight="600">
+    <tspan fill="#38BDF8">&lt;</tspan>
+    <tspan fill="#F8FAFC">Software Developer · Java, SQL &amp; Frontend</tspan>
+    <tspan fill="#F472B6"> /&gt;</tspan>
+  </text>
+
+  <text x="48" y="192" fill="#94A3B8" font-family="monospace" font-size="13">// Desarrollo de soluciones de software escalables, automatización de flujos</text>
+  <text x="48" y="212" fill="#94A3B8" font-family="monospace" font-size="13">// y aplicaciones web con arquitectura limpia, bases de datos y Scrum.</text>
+
+  <text x="615" y="175" fill="#A855F7" fill-opacity="0.15" font-family="monospace" font-size="130" font-weight="bold">{  }</text>
+  <text x="655" y="70" fill="#38BDF8" fill-opacity="0.8" font-family="monospace" font-size="12">@SpringBootApplication</text>
+  <text x="680" y="105" fill="#F472B6" fill-opacity="0.8" font-family="monospace" font-size="12">def run_workflow():</text>
+  <text x="705" y="140" fill="#C084FC" fill-opacity="0.8" font-family="monospace" font-size="12">SELECT * FROM projects;</text>
+  <text x="665" y="198" fill="#38BDF8" fill-opacity="0.8" font-family="monospace" font-size="12">git push origin main</text>
+
+  <path d="M 1 254 L 849 254" stroke="url(#bottomBar)" stroke-width="5" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,16 @@
+<svg width="850" height="64" viewBox="0 0 850 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footGrad" x1="0" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#F472B6" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="848" height="56" rx="10" fill="#0F111A" stroke="#2D244C" stroke-width="1.2" />
+  <text x="425" y="34" font-family="monospace" font-size="15" font-weight="600" text-anchor="middle">
+    <tspan fill="#38BDF8">&lt; </tspan>
+    <tspan fill="#F8FAFC">Natalia Rolón Leal · Software Developer</tspan>
+    <tspan fill="#F472B6"> /&gt;</tspan>
+  </text>
+  <path d="M 1 61 L 849 61" stroke="url(#footGrad)" stroke-width="4" stroke-linecap="round" />
+</svg>
